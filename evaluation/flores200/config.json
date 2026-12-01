@@ -1,0 +1,27 @@
+{
+  "dataset_id": "facebook/flores",
+  "dataset_revision": "main",
+  "split": "devtest",
+  "expected_sentences": 1012,
+  "model_id": "facebook/nllb-200-distilled-600M",
+  "generation": {
+    "num_beams": 4,
+    "do_sample": false,
+    "max_length": 256,
+    "default_cpu_batch_size": 4,
+    "default_cuda_batch_size": 8
+  },
+  "flores_spm_url": "https://dl.fbaipublicfiles.com/large_objects/nllb/models/spm_200/flores200_sacrebleu_tokenizer_spm.model",
+  "language_pairs": [
+    {"id": "English-Tamil", "source_language": "English", "target_language": "Tamil", "source_code": "eng_Latn", "target_code": "tam_Taml"},
+    {"id": "Tamil-English", "source_language": "Tamil", "target_language": "English", "source_code": "tam_Taml", "target_code": "eng_Latn"},
+    {"id": "English-Kannada", "source_language": "English", "target_language": "Kannada", "source_code": "eng_Latn", "target_code": "kan_Knda"},
+    {"id": "Kannada-English", "source_language": "Kannada", "target_language": "English", "source_code": "kan_Knda", "target_code": "eng_Latn"},
+    {"id": "English-German", "source_language": "English", "target_language": "German", "source_code": "eng_Latn", "target_code": "deu_Latn"},
+    {"id": "German-English", "source_language": "German", "target_language": "English", "source_code": "deu_Latn", "target_code": "eng_Latn"},
+    {"id": "English-Bhojpuri", "source_language": "English", "target_language": "Bhojpuri", "source_code": "eng_Latn", "target_code": "bho_Deva"},
+    {"id": "Bhojpuri-English", "source_language": "Bhojpuri", "target_language": "English", "source_code": "bho_Deva", "target_code": "eng_Latn"},
+    {"id": "Tamil-Kannada", "source_language": "Tamil", "target_language": "Kannada", "source_code": "tam_Taml", "target_code": "kan_Knda"},
+    {"id": "Kannada-Tamil", "source_language": "Kannada", "target_language": "Tamil", "source_code": "kan_Knda", "target_code": "tam_Taml"}
+  ]
+}

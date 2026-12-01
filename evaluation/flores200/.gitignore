@@ -1,0 +1,8 @@
+# FLORES text and its outputs are governed by the dataset access conditions.
+/dataset/*
+/sources/
+/references/
+/hypotheses/
+/examples/
+/logs/
+/results/
